@@ -26,3 +26,35 @@ Example:
         This is a scrolling text.
     </marquee>
     
+
+---------------------
+
+* <figure>
+- Wraps media like images, charts, or code with a caption.
+- Use when the image needs a caption.
+
+<figure>
+  <img src="cat.jpg" alt="Cat">
+  <figcaption>A cute cat.</figcaption>
+</figure>
+
+
+-----------------------
+
+* Inline Element --- only the width it needs and stays on the same line.
+
+-----------------
+
+* Block Element --- Takes the full width and starts on a new line. 
+
+-----------------
+
+* <em> 
+    - Adds semantic emphasis (importance). Usually displayed in italics.
+    - Meaningful for screen readers.
+    - Usually italic by default.
+
+-----------------
+
+* <i> 
+    - Displays text in italic style without adding emphasis. 

@@ -33,3 +33,14 @@ console.log(null === undefined); // false - types are different, Object === unde
 
     undefined → Not assigned yet
     null → Intentionally empty
+
+----------------------------------
+* NaN - NaN is not equal to anything, including itself.
+
+    console.log( NaN == NaN); // false
+    console.log( NaN === NaN); // false
+    
+- Interview Tip:
+    Never compare NaN using == or ===. Always use Number.isNaN() to check if a value is NaN.
+
+    
