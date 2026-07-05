@@ -25,3 +25,34 @@ Q. Can JSX return multiple elements?
 Memory Trick
 JSX = HTML-like syntax inside JavaScript.
 React doesn't run JSX directly—it converts it to JavaScript.
+
+
+---------------------------------------------------------
+
+
+## Higher Order Component (HOC)
+> **HOC = Component in ➜ Enhanced Component out.**
+
+### Example
+
+```jsx
+function withAuth(Component) {
+  return function EnhancedComponent() {
+    return <Component />;
+  };
+}
+```
+
+Usage:
+
+```jsx
+const ProtectedProfile = withAuth(Profile);
+```
+
+### Uses
+
+* ✅ Authentication
+* ✅ Logging
+* ✅ Permission checks
+* ✅ Reusing component logic
+

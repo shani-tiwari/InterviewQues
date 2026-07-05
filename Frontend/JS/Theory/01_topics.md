@@ -1,5 +1,12 @@
 
+## Topics:
+1. Throttling
+2. Debouncing
+3. Common JavaScript errors
+4. Temporal Dead Zone
+5. Pop-up boxes
 
+------------------------------
 
 
 
@@ -29,11 +36,13 @@ let a = 10;
 console.log(a); // ✅ 10
 
 --------------
+
 * Interview Tip
 ✅ function foo() {} → Fully hoisted, callable before declaration.
 ✅ var foo = function() {} → Fully hoisted, callable before declaration. (var is not in TDZ)
 ❌ const foo = () => {} → In TDZ until its declaration line is executed, Calling it before the declaration hits the TDZ.
 ❌ let foo = function() {} → Also in TDZ until its declaration line is executed.
+
 --------------
 
 
